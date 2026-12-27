@@ -1,0 +1,231 @@
+{
+  "question": "תרגיל בדוי. האם שני הרישומים מתייחסים לאותו חניך?",
+  "focus": "A1",
+  "sources": {
+    "A": {
+      "locator": "ארכיון לדוגמה, פנקס הקבלה, כרך א",
+      "parents": []
+    },
+    "B": {
+      "locator": "ארכיון לדוגמה, חלוקת ציוד, מחזור חורף",
+      "parents": []
+    },
+    "C": {
+      "locator": "ארכיון לדוגמה, יומן מסירת שוברים",
+      "parents": []
+    },
+    "I": {
+      "locator": "מפתח מאוחר לפנקס הקבלה",
+      "parents": [
+        "A"
+      ]
+    },
+    "J": {
+      "locator": "תרגום המפתח",
+      "parents": [
+        "I"
+      ]
+    },
+    "T": {
+      "locator": "עדות לדוגמה, מקור הידיעה לא בורר",
+      "parents": null
+    },
+    "N": {
+      "locator": "קטע ששרד מרשימת החדרים",
+      "parents": []
+    }
+  },
+  "records": {
+    "A0": {
+      "source": "A",
+      "at": "דף 4א, שורה 6",
+      "event": "admission",
+      "raw": "תיק 31",
+      "keys": {
+        "file": "winter/31"
+      }
+    },
+    "A1": {
+      "source": "A",
+      "at": "דף 4א, שורה 7",
+      "event": "admission",
+      "raw": "גולדשט[י?]ן, בן 14, אפוטרופוס ג־8",
+      "when": "1910-11",
+      "keys": {
+        "guardian": "winter/G8"
+      }
+    },
+    "A2": {
+      "source": "A",
+      "at": "דף 4א, שורה 8",
+      "event": "admission",
+      "raw": "תיק 33",
+      "keys": {
+        "file": "winter/33"
+      }
+    },
+    "B0": {
+      "source": "B",
+      "at": "גיליון 2, שורה 1",
+      "event": "distribution",
+      "raw": "תיק 31",
+      "keys": {
+        "file": "winter/31"
+      }
+    },
+    "B1": {
+      "source": "B",
+      "at": "גיליון 2, שורה 2",
+      "event": "distribution",
+      "raw": "Goldsteyn, 16, שובר 47",
+      "when": "1910-12-15",
+      "keys": {
+        "voucher": "winter/V47"
+      }
+    },
+    "B2": {
+      "source": "B",
+      "at": "גיליון 2, שורה 3",
+      "event": "distribution",
+      "raw": "תיק 33",
+      "keys": {
+        "file": "winter/33"
+      }
+    },
+    "C1": {
+      "source": "C",
+      "at": "דף 12ב, שורה 2",
+      "event": "issue",
+      "raw": "נמסר לג־8 שובר 47",
+      "when": "1910-12-01",
+      "keys": {
+        "guardian": "winter/G8",
+        "voucher": "winter/V47"
+      }
+    },
+    "I1": {
+      "source": "I",
+      "at": "כרטיס 17",
+      "event": "index",
+      "raw": "גולדשטיין, בן 14, ג־8",
+      "keys": {
+        "guardian": "winter/G8"
+      }
+    },
+    "J1": {
+      "source": "J",
+      "at": "שורה 17",
+      "event": "translation",
+      "raw": "Goldsteyn, 14"
+    },
+    "T1": {
+      "source": "T",
+      "at": "00:09–00:16",
+      "event": "recollection",
+      "raw": "הוא קיבל מעיל אחד"
+    },
+    "N1": {
+      "source": "N",
+      "at": "דף 3 מתוך מספר לא ידוע",
+      "event": "absence",
+      "raw": "אין התאמה בקטע ששרד",
+      "checks": {
+        "expected": true,
+        "scope": false,
+        "survival": false,
+        "readable": true,
+        "variants": false,
+        "controls": false
+      }
+    }
+  },
+  "before": [
+    [
+      "A1",
+      "C1"
+    ],
+    [
+      "C1",
+      "B1"
+    ]
+  ],
+  "series": [
+    {
+      "field": "file",
+      "left": [
+        "A0",
+        "A1",
+        "A2"
+      ],
+      "right": [
+        "B0",
+        "B1",
+        "B2"
+      ]
+    }
+  ],
+  "hypotheses": [
+    {
+      "claim": "חניך אחד נרשם פעמיים",
+      "test": "בדוק אם בספח השובר מופיעים מספר תיק והורה תואמים לפנקס הקבלה.",
+      "evidence": [
+        {
+          "record": "A1",
+          "stance": "supports",
+          "why": "האפוטרופוס הנזכר בשורת הקבלה חוזר ביומן."
+        },
+        {
+          "record": "C1",
+          "stance": "supports",
+          "why": "השובר מקשר את האפוטרופוס לרישום החלוקה."
+        },
+        {
+          "record": "B1",
+          "stance": "challenges",
+          "why": "פער של שנתיים בגיל בתוך שבועות טעון הסבר."
+        },
+        {
+          "record": "I1",
+          "stance": "supports",
+          "why": "המפתח משחזר את הקריאה, בכפוף למקורו."
+        },
+        {
+          "record": "J1",
+          "stance": "supports",
+          "why": "התעתיק דומה לשם בחלוקה אך מקורו במפתח."
+        },
+        {
+          "record": "T1",
+          "stance": "lead",
+          "why": "לא ידוע אם העד ראה את החלוקה."
+        },
+        {
+          "record": "N1",
+          "stance": "challenges",
+          "why": "לכאורה חסר בפנקס החדרים. יש לבדוק את הכיסוי."
+        }
+      ]
+    },
+    {
+      "claim": "שני חניכים שונים היו באחריות אותו אפוטרופוס",
+      "test": "אתר את כל השוברים של ג־8 ובדוק אם קיימים שני תיקי קבלה וגילים שונים באותם ימים.",
+      "evidence": [
+        {
+          "record": "B1",
+          "stance": "supports",
+          "why": "הגיל שונה מהגיל בפנקס."
+        },
+        {
+          "record": "A1",
+          "stance": "lead",
+          "why": "מספר התיק לא קריא."
+        },
+        {
+          "record": "C1",
+          "stance": "lead",
+          "why": "עוד לא ידוע לכמה חניכים מונה האפוטרופוס."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "question": "תרגיל בדוי. האם רישום הלידה במפתח שייך ליונה שלנו?",
+  "focus": "C1",
+  "sources": {
+    "I": {"locator": "מפתח לידות לדוגמה, עיירה א, 1904", "parents": []},
+    "S": {"locator": "כרטיס תלמיד לדוגמה", "parents": []},
+    "U": {"locator": "עדות הדוד לדוגמה", "parents": []},
+    "W": {"locator": "עדות השכנה לדוגמה", "parents": []}
+  },
+  "records": {
+    "I1": {"source": "I", "at": "עמוד 7, רישום 23", "event": "birth_index", "raw": "יונה לרנוביץ, ההורים אינם במפתח", "when": "1904", "keys": {"grandfather_name": "יונה"}},
+    "C1": {"source": "S", "at": "צד א", "event": "school_card", "raw": "יונה לרנוביץ, נולד בעיירה ב 1904, בן דוד", "when": "1919", "keys": {"grandfather_name": "יונה"}},
+    "U1": {"source": "U", "at": "עמוד 2", "event": "testimony", "raw": "אחי בנימין מעיירה א קרא לבנו יונה על שם אבינו", "keys": {"grandfather_name": "יונה"}},
+    "W1": {"source": "W", "at": "עמוד 5", "event": "silence", "raw": "השכנה מונה את ילדי דוד ואינה מזכירה רישום בעיירה א", "checks": {"asked": false, "access": true, "contact": true, "telling": true, "baseline": false}}
+  },
+  "hypotheses": [
+    {
+      "claim": "הרישום שייך ליונה בן דוד",
+      "test": "פתח את הרישום המלא בפנקס וקרא את שמות ההורים.",
+      "found_by": ["name", "year"],
+      "evidence": [
+        {"record": "I1", "stance": "supports", "fields": ["name", "year"], "why": "אותו שם ואותה שנה."},
+        {"record": "C1", "stance": "challenges", "fields": ["birthplace"], "why": "הכרטיס מציין לידה בעיירה אחרת."},
+        {"record": "W1", "stance": "challenges", "why": "השכנה לא הזכירה עיירה א."}
+      ]
+    },
+    {
+      "claim": "הרישום שייך לבן הדוד יונה בן בנימין",
+      "test": "פתח את הרישום המלא בפנקס וקרא את שמות ההורים.",
+      "found_by": ["name", "year"],
+      "evidence": [
+        {"record": "U1", "stance": "supports", "fields": ["birthplace", "father"], "why": "ילד אחר באותו שם, במשפחה שגרה בעיירה א."},
+        {"record": "I1", "stance": "supports", "fields": ["name"], "why": "השם מתאים גם לו."}
+      ]
+    }
+  ]
+}

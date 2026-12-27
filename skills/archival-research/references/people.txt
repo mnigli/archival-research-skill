@@ -1,0 +1,53 @@
+# Search hints. given|forms of one name|customary companion names. A companion may be another person.
+given|שלמה,שלימה,Szloma,Szlama,Szlomo,Schlomo,Shlomo,Shloyme,Salomon,Solomon,Шлема,Шлёма,Шлойме,Шлома,Соломон|זלמן,Zalman,Zelman,Залман
+given|אריה,Arie,Aryeh,Arje,Арье,Арий|ליב,לייב,Leib,Lejb,Leyb,Leiba,Лейб,Лейба,Leon,Лев
+given|יהודה,Jehuda,Yehuda,Juda,Иуда,Юда|ליב,לייב,Leib,Lejb,Leyb,Leiba,Лейб,Лейба,Leon,Лев
+given|צבי,Zvi,Cwi,Tzvi,Zwi,Цви|הירש,הערש,Hirsz,Hersz,Hirsch,Hersch,Hirsh,Hersh,Гирш,Гирша,Герш,Хирш,Herman,Григорий
+given|נפתלי,Naftali,Naftuli,Нафтали,Нафтула|הירש,הערש,Hirsz,Hersz,Hirsch,Hersch,Гирш,Герш
+given|דב,דוב,Dow,Dov,Дов|בער,בר,Ber,Beer,Berl,Berko,Бер,Берко,Bernard,Борис
+given|יששכר,Issachar,Isachar,Иссахар|בער,בר,Ber,Berl,Бер,Берко
+given|זאב,Zeev,Zew,Зеев|וולף,וואלף,Wolf,Wulf,Welwel,Вольф,Вульф,Вельвель,Владимир
+given|בנימין,Binyamin,Beniamin,Benjamin,Вениамин,Биньямин|וולף,Wolf,Wulf,Вольф,Вульф
+given|מנחם,Menachem,Menahem,Менахем|מענדל,מנדל,Mendel,Mendl,Мендель,Mane,Мане,Emanuel
+given|נחום,Nachum,Nochum,Nochim,Nuchim,Nahum,Nochem,Нахум,Нохим,Нухим,Наум|
+given|משה,Mosze,Moszek,Moshe,Mojsze,Mojżesz,Moses,Мошка,Мойше,Мовша,Моисей,Movsha|
+given|יעקב,Jakub,Jakob,Jankiel,Yakov,Yankel,Jacob,Янкель,Яков,Yaakov|
+given|יצחק,Icchok,Icek,Itzik,Izaak,Isaac,Icchak,Yitzhak,Ицко,Ицик,Ицхак,Исаак|אייזיק,Aizik,Ajzyk,Айзик
+given|אברהם,Abram,Abraham,Avraham,Awrum,Абрам,Авраам,Аврум|
+given|ישראל,Izrael,Israel,Srul,Yisroel,Исроэль,Израиль,Сруль|איסר,Iser,Isser,Иссер
+given|שמואל,Szmul,Szmuel,Samuel,Shmuel,Schmuel,Шмуль,Шмуэль,Самуил|
+given|מרדכי,Mordechaj,Mordko,Mordechai,Мордух,Мордхай,Мордко|מוטל,Motel,Motl,Мотель,Marcus,Марк
+given|אליעזר,Eliezer,Lejzer,Leizer,Лейзер,Элиэзер|ליפמן,Lipman,Липман
+given|אלעזר,Elazar,Eleazar,Lejzor,Lazar,Лазарь,Элазар|
+given|יוסף,Josef,Józef,Joseph,Josel,Yosef,Iosif,Иосиф,Иосель,Йосеф|
+given|דוד,Dawid,David,Dowid,Давид,Довид|
+given|אפרים,Efraim,Efroim,Froim,Ephraim,Эфраим,Фроим|פישל,Fiszel,Fishel,Фишель
+given|אשר,Aszer,Asher,Uszer,Ушер,Ашер|אנשל,Anszel,Anshel,Аншель
+given|אלכסנדר,Aleksander,Alexander,Александр|סנדר,Sender,Сендер
+given|יהושע,Jehoszua,Joshua,Yehoshua,Szyja,Ovshia,Иошуа,Шия|השל,Heszel,Heschel,Falk,Фальк
+given|יונה,Jona,Jonas,Yona,Jonah,Иона|
+given|חיים,Chaim,Hayim,Haim,Хаим|
+given|אהרן,Aron,Aharon,Aaron,Арон,Аарон|
+given|שרה,Sara,Sura,Sarah,Сара,Сура|סוניה,Sonia,Соня
+given|רבקה,Rywka,Riwka,Rivka,Rebecca,Ривка|ריווא,Riva,Рива
+given|רחל,Rachela,Ruchla,Rachel,Рахиль,Рохля|ראשל,Raszel,Rose,Роза
+given|ציפורה,צפורה,Cypora,Zipora,Tzipora,Ципора|פייגא,פייגל,Fejga,Feiga,Feigel,Фейга,Фейгл,Фаня,Фаина,Fania,Faina
+given|חיה,Chaja,Haya,Chaya,Хая|Clara,Klara,Клара
+given|ביילא,ביילה,Bejla,Beila,Beyla,Бейля,Бейла,Бейль|Berta,Bella,Белла
+given|אסתר,Estera,Ester,Esther,Эстер,Эсфирь|
+given|חנה,Chana,Hanna,Hannah,Анна,Хана|
+# The companion names above, as names in their own right.
+given|ליב,לייב,Leib,Lejb,Leyb,Leiba,Лейб,Лейба|
+given|הירש,הערש,Hirsz,Hersz,Hirsch,Hersch,Hirsh,Hersh,Гирш,Гирша,Герш,Хирш|
+given|בער,Ber,Beer,Berl,Berko,Бер,Берко|
+given|וולף,וואלף,Wolf,Wulf,Welwel,Вольф,Вульф,Вельвель|
+given|מענדל,מנדל,Mendel,Mendl,Мендель|
+given|זלמן,Zalman,Zelman,Залман|
+given|פייגא,פייגל,Fejga,Feiga,Feigel,Фейга,Фейгл|Fania,Faina,Фаня,Фаина
+# role|terms used instead of a surname. Add the wording of the collection with --role.
+role|בן הרב,בהרב,בנו של הרב,בת הרב,אשת הרב,חתן הרב,רב דפה,הרב דפה,הרבנית,בן השוחט,בן החזן,בן המלמד,דעם רבס זון,דעם רב׳ס,רביצין
+role|syn rabina,córka rabina,żona rabina,rabin miejscowy,syn rzezaka,zięć rabina
+role|сын раввина,дочь раввина,жена раввина,местный раввин,сын резника,зять раввина
+role|сын рабіна,дачка рабіна,жонка рабіна,син рабина,дочка рабина,дружина рабина
+role|rabino sūnus,rabino duktė,rabino žmona,vietos rabinas
+role|sohn des rabbiners,tochter des rabbiners,rabbinerssohn,rabbi's son,son of the rabbi,rabbi's wife,daughter of the rabbi

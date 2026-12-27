@@ -1,0 +1,24 @@
+{
+  "question": "תרגיל בדוי. כמה טפסים יש לפתוח ואילו עמודים כדאי לאתר בספרי הקליטה?",
+  "forms": {
+    "A": {
+      "records": ["catalog/51", "index/84"],
+      "images": ["film-X/031/front", "film-X/031/back"],
+      "ref": {"series": "North-1932", "list": "42", "page": "9", "entry": "203"}
+    },
+    "B": {
+      "records": ["catalog/51"],
+      "images": ["film-X/031/back"]
+    },
+    "C": {
+      "records": ["catalog/52"],
+      "images": ["film-X/032/front"],
+      "ref": {"series": "South-1932", "list": "42", "page": "9", "entry": "204"}
+    },
+    "D": {
+      "records": ["catalog/90"],
+      "images": ["film-Y/612/front"],
+      "ref": {"series": "North-1932", "list": "42", "page": "9", "entry": "204"}
+    }
+  }
+}
